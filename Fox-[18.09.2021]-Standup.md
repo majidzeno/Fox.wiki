@@ -20,9 +20,7 @@
 * Work on the demo day project
 * Read more about clean code
 
-
-
-#Amr Mohamed 
+# Amr Mohamed 
 
 ### Last Week 
 * Create a side navbar 
