@@ -1,7 +1,7 @@
 # Maria Ayman
 ### Last week
-* created a profile page
+* Created a profile page
 
 ### Next week
-* update profile page ui
-* update profile page posts
+* Update profile page UI
+* Update profile page posts
