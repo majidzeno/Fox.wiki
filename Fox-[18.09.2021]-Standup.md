@@ -19,3 +19,12 @@
 * Introduction to unit testing ( jest )
 * Work on demo day project
 * Read more about clean code
+
+
+
+#Amr Mohamed 
+### Last Week 
+* Create a side navbar 
+* Styling the home Page 
+* Add new icon using font awsome 
+* Create a grid system for web site
